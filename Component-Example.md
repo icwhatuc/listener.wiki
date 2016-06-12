@@ -1,3 +1,6 @@
+Our modules should look like this:
+
+```js
 /* use es6 */
 
 export default class DataProcessorExample() {
@@ -10,3 +13,4 @@ export default class DataProcessorExample() {
     next(errors, processedData);
   }
 }
+```
